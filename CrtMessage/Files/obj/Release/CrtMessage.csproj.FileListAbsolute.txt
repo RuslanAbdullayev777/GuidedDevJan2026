@@ -16,3 +16,4 @@ C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMessage\
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMessage\Files\obj\Release\CrtMessage.csproj.CoreCompileInputs.cache
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMessage\Files\obj\Release\CrtMessage.dll
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMessage\Files\obj\Release\CrtMessage.pdb
+C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMessage\Files\obj\Release\CrtMessage.sourcelink.json

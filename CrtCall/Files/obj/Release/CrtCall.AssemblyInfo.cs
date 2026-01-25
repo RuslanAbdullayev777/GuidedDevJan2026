@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrtCall")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.3.2.4199")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.3.2.4199")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.3.2.4199+caef015210f8470b2ef74f7ba6ccc836eb8fbd0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrtCall")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrtCall")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.3.2.4199")]

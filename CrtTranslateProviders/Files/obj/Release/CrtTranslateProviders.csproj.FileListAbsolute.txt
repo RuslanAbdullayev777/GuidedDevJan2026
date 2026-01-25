@@ -16,3 +16,4 @@ C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtTranslat
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtTranslateProviders\Files\obj\Release\CrtTranslateProviders.csproj.CoreCompileInputs.cache
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtTranslateProviders\Files\obj\Release\CrtTranslateProviders.dll
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtTranslateProviders\Files\obj\Release\CrtTranslateProviders.pdb
+C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtTranslateProviders\Files\obj\Release\CrtTranslateProviders.sourcelink.json

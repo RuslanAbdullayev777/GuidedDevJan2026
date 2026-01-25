@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "14f188b7-fa59-4423-9e6a-6dae3aa2632f",
+    "Name": "UsrYachtRelatedPage",
+    "ModifiedOnUtc": "\/Date(1769361487000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacht (Page settings)",
+    "DependsOn": []
+  }
+}

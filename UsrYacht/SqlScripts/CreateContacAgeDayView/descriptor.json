@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "ea367d0a-0a66-19b9-ad19-cbdec0c98bf5",
+    "Name": "CreateContacAgeDayView",
+    "DBEngineType": 0,
+    "InstallType": 0,
+    "ModifiedOnUtc": "\/Date(1769358823000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

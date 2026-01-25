@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrtProductivityApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.3.2.4199")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.3.2.4199")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.3.2.4199+caef015210f8470b2ef74f7ba6ccc836eb8fbd0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrtProductivityApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrtProductivityApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.3.2.4199")]

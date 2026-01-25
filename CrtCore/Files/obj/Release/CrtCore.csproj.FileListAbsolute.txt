@@ -16,3 +16,4 @@ C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtCore\Fil
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtCore\Files\obj\Release\CrtCore.csproj.CoreCompileInputs.cache
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtCore\Files\obj\Release\CrtCore.dll
 C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtCore\Files\obj\Release\CrtCore.pdb
+C:\Academy\Builds\D5DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtCore\Files\obj\Release\CrtCore.sourcelink.json

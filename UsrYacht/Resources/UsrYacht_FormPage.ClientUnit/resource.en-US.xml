@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yacht form page" />
+			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value=" Push me!" />
 			<Item Name="LocalizableStrings.addRecord_ac9fvbh_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_nntwomr_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_vn6jb9u_caption.Value" Value="Add new" />
